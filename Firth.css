@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eee;
+}
+
+.choose {
+    margin-top: 50px;
+    text-align: center;
+    height: 120px;
+}
+
+p {
+    position: relative;
+    bottom: -10px;
+}
+
+#id {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+/* first-column  */
+div.first-column {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+
+}
+
+div.TOP-LEFT {
+    position: relative;
+    bottom: -30PX;
+
+}
+
+div.BOTTOM-LEFT {
+    position: relative;
+    bottom: -150px;
+}
+
+h3.top-left {
+    position: relative;
+    right: -220px;
+}
+
+p.top-left {
+    position: relative;
+    right: -50px;
+    bottom: -20px;
+}
+
+
+/* second-column  */
+div.second-column {
+    background-image: url("mmmmmmmm.jpeg");
+    color: aqua;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    border-radius: 50%;
+}
+
+div.TOP {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 250px;
+    position: relative;
+    top: 10px;
+}
+
+.CPU img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+
+}
+
+.SERVER img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+div.BOTTOM {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 250px;
+    position: relative;
+    top: -10px;
+}
+
+.NETWORK img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+
+}
+
+.IDEA img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+div.conter {
+    display: grid;
+    row-gap: 10px;
+}
+
+
+h2 {
+    color: white;
+    text-align: center;
+    margin: 5px 0;
+}
+
+p.ee {
+    color: #c9c1c1;
+    text-align: center;
+    margin: 5px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* third-column */
+div.third-column {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+div.TOP-RIGHT {
+    position: relative;
+    bottom: -30PX;
+
+}
+
+div.BOTTOM-RIGHT {
+    position: relative;
+    bottom: -150px;
+}
+
+
+
+p.top-right {
+    position: relative;
+    bottom: -20px;
+}
